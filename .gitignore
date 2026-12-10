@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+measurements/
+secrets.yaml
+.storage/
+*.mp4
+*.jpg
+*.png
+*.log
